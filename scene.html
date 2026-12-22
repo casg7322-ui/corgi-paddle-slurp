@@ -1,0 +1,273 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+ html,body{margin:0;padding:0;background:#0b2239} svg{display:block}
+ text{font-family:"DejaVu Sans",sans-serif}
+</style></head><body>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#17506e"/><stop offset=".55" stop-color="#0e3852"/><stop offset="1" stop-color="#08263c"/>
+ </linearGradient>
+ <radialGradient id="earth" cx=".35" cy=".3" r=".95">
+  <stop offset="0" stop-color="#7fd4ff"/><stop offset=".45" stop-color="#2b8fe0"/><stop offset="1" stop-color="#0b4f9e"/>
+ </radialGradient>
+ <radialGradient id="glass" cx=".3" cy=".22" r=".9">
+  <stop offset="0" stop-color="#dff6ff" stop-opacity=".34"/><stop offset=".55" stop-color="#bfeaff" stop-opacity=".10"/><stop offset="1" stop-color="#8fd2ff" stop-opacity=".20"/>
+ </radialGradient>
+ <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f0dfc4"/>
+ </linearGradient>
+ <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#f6a94b"/><stop offset="1" stop-color="#e07f2e"/>
+ </linearGradient>
+ <clipPath id="port"><circle cx="752" cy="278" r="202"/></clipPath>
+ <clipPath id="cupclip"><path d="M618 688 L806 688 L782 846 Q780 866 758 866 L666 866 Q644 866 642 846 Z"/></clipPath>
+</defs>
+
+<!-- cabin wall -->
+<rect width="1024" height="1024" fill="url(#wall)"/>
+<g stroke="#0a2c44" stroke-width="4" opacity=".65">
+ <path d="M0 210 H1024M0 858 H1024M212 0 V1024M884 0 V1024"/>
+</g>
+<g fill="#9fd8ef" opacity=".5">
+ <circle cx="42" cy="42" r="7"/><circle cx="982" cy="42" r="7"/><circle cx="42" cy="982" r="7"/><circle cx="982" cy="982" r="7"/>
+ <circle cx="212" cy="42" r="6"/><circle cx="884" cy="982" r="6"/><circle cx="42" cy="520" r="6"/>
+</g>
+<!-- warm cabin glow behind corgi -->
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#ffb35c" stop-opacity=".20"/><stop offset="1" stop-color="#ffb35c" stop-opacity="0"/></radialGradient></defs><ellipse cx="430" cy="560" rx="470" ry="440" fill="url(#glow)"/>
+<!-- hazard stripe floor edge -->
+<g opacity=".9">
+ <rect x="0" y="972" width="1024" height="52" fill="#f4b63f"/>
+ <path d="M-40 1024 L40 972 h56 L16 1024Z M120 1024 L200 972 h56 L176 1024Z M280 1024 L360 972 h56 L336 1024Z M440 1024 L520 972 h56 L496 1024Z M600 1024 L680 972 h56 L656 1024Z M760 1024 L840 972 h56 L816 1024Z M920 1024 L1000 972 h56 L976 1024Z" fill="#17344d"/>
+</g>
+<!-- snack bay sign -->
+<g transform="rotate(-3 128 118)">
+ <rect x="38" y="82" width="196" height="72" rx="14" fill="#f7e8c8" stroke="#12334d" stroke-width="6"/>
+ <text x="136" y="114" text-anchor="middle" font-size="25" font-weight="bold" fill="#17344d">SNACK BAY</text>
+ <text x="136" y="142" text-anchor="middle" font-size="19" font-weight="bold" fill="#c45a2d">ZERO-G · 03</text>
+</g>
+
+<!-- porthole with Earth -->
+<circle cx="752" cy="278" r="238" fill="#315b74" stroke="#0d2c42" stroke-width="8"/>
+<circle cx="752" cy="278" r="218" fill="#8fb9cc"/>
+<g clip-path="url(#port)">
+ <rect x="540" y="66" width="424" height="424" fill="#04182e"/>
+ <g fill="#ffffff">
+  <circle cx="600" cy="130" r="3.5"/><circle cx="660" cy="96" r="2.6"/><circle cx="905" cy="120" r="3.4"/>
+  <circle cx="940" cy="220" r="2.6"/><circle cx="585" cy="250" r="2.8"/><circle cx="880" cy="420" r="3"/>
+  <circle cx="640" cy="430" r="2.4"/><circle cx="820" cy="92" r="2.4"/><circle cx="955" cy="340" r="3.2"/>
+ </g>
+ <circle cx="778" cy="330" r="205" fill="url(#earth)"/>
+ <g fill="#43b06a">
+  <path d="M640 250 q55-58 118-34 q44 18 24 58 q-16 34-62 30 q-30 26-66 8 q-44-22-14-62Z"/>
+  <path d="M820 392 q58-30 96 8 q30 32-8 62 q-44 32-88 2 q-38-28 0-72Z"/>
+  <path d="M672 420 q34-18 58 6 q20 22-8 42 q-34 22-58-4 q-18-24 8-44Z"/>
+  <path d="M872 196 q40-24 66 4 q22 26-8 46 q-36 22-62-6 q-20-24 4-44Z"/>
+ </g>
+ <g fill="#ffffff" opacity=".88">
+  <ellipse cx="700" cy="300" rx="74" ry="12"/><ellipse cx="845" cy="330" rx="88" ry="13"/>
+  <ellipse cx="760" cy="452" rx="96" ry="12"/><ellipse cx="905" cy="262" rx="58" ry="10"/>
+  <ellipse cx="655" cy="392" rx="54" ry="13"/>
+ </g>
+ <g fill="#7ed491" opacity=".55"><circle cx="700" cy="252" r="17"/><circle cx="742" cy="272" r="13"/><circle cx="856" cy="424" r="15"/><circle cx="700" cy="436" r="11"/><circle cx="896" cy="214" r="12"/></g>
+ <path d="M573 330 a205 205 0 0 1 410 0 a245 245 0 0 0-410 0Z" fill="#062a52" opacity=".35"/>
+ <circle cx="778" cy="330" r="205" fill="none" stroke="#aee6ff" stroke-width="7" opacity=".75"/>
+</g>
+<circle cx="752" cy="278" r="202" fill="none" stroke="#0d2c42" stroke-width="7"/>
+<g fill="#dceef5" stroke="#0d2c42" stroke-width="3">
+ <circle cx="752" cy="52" r="9"/><circle cx="752" cy="504" r="9"/><circle cx="526" cy="278" r="9"/><circle cx="978" cy="278" r="9"/>
+ <circle cx="592" cy="118" r="8"/><circle cx="912" cy="118" r="8"/><circle cx="592" cy="438" r="8"/><circle cx="912" cy="438" r="8"/>
+</g>
+
+<!-- tether cord to wall anchor -->
+<path d="M512 742 q-120 90-196 44 q-70-42-138 22 q-44 42-104 18" fill="none" stroke="#f4b63f" stroke-width="11" stroke-linecap="round"/>
+<path d="M512 742 q-120 90-196 44 q-70-42-138 22 q-44 42-104 18" fill="none" stroke="#17344d" stroke-width="11" stroke-linecap="round" stroke-dasharray="4 26" opacity=".55"/>
+<circle cx="70" cy="826" r="24" fill="#8fb9cc" stroke="#0d2c42" stroke-width="6"/>
+<circle cx="70" cy="826" r="9" fill="#17344d"/>
+
+<!-- backpack -->
+<g transform="rotate(24 560 520)">
+ <rect x="486" y="408" width="150" height="238" rx="42" fill="#d95f43" stroke="#12334d" stroke-width="8"/>
+ <rect x="512" y="438" width="98" height="64" rx="16" fill="#f7e8c8" stroke="#12334d" stroke-width="5"/>
+ <circle cx="561" cy="552" r="30" fill="#8fd2ff" stroke="#12334d" stroke-width="5"/>
+ <circle cx="561" cy="552" r="14" fill="#2b8fe0"/>
+ <rect x="522" y="600" width="78" height="18" rx="9" fill="#17344d"/>
+</g>
+
+<!-- suit body, diagonal float -->
+<g transform="rotate(24 500 600)">
+ <!-- legs: short, paddling -->
+ <path d="M428 726 q-44 66-96 74 q-40 6-44-30 q-4-40 44-62 l58-30Z" fill="url(#suit)" stroke="#12334d" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M548 744 q10 78-34 116 q-34 28-58-2 q-26-34 12-70 l44-50Z" fill="url(#suit)" stroke="#12334d" stroke-width="8" stroke-linejoin="round"/>
+ <!-- boots -->
+ <ellipse cx="300" cy="782" rx="52" ry="34" fill="#d95f43" stroke="#12334d" stroke-width="8" transform="rotate(-18 300 782)"/>
+ <ellipse cx="482" cy="862" rx="54" ry="34" fill="#d95f43" stroke="#12334d" stroke-width="8" transform="rotate(14 482 862)"/>
+ <path d="M262 792 q40 14 78 2M444 874 q40 10 76-4" stroke="#fff3d6" stroke-width="9" fill="none" stroke-linecap="round"/>
+ <!-- torso -->
+ <path d="M382 500 q0-78 88-92 q118-18 148 74 q26 84 6 190 q-16 92-112 100 q-104 8-132-84 q-18-66 2-188Z" fill="url(#suit)" stroke="#12334d" stroke-width="9"/>
+ <path d="M392 690 q108 44 228 6" fill="none" stroke="#d9c39c" stroke-width="10"/>
+ <!-- belly patch -->
+ <ellipse cx="502" cy="668" rx="72" ry="58" fill="#fffdf6" opacity=".8"/>
+</g>
+<!-- tail nub peeking from suit -->
+<path d="M642 690 q52-6 58 34 q4 36-38 42 q-38 4-44-32 q-4-34 24-44Z" fill="url(#fur)" stroke="#12334d" stroke-width="7"/>
+<ellipse cx="678" cy="716" rx="16" ry="12" fill="#fff3d6"/>
+
+<!-- left arm paddling back -->
+<path d="M392 566 q-96 10-138 74 q-30 46 6 72 q38 26 84-16 q42-38 66-92Z" fill="url(#suit)" stroke="#12334d" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="272" cy="696" r="34" fill="#f6a94b" stroke="#12334d" stroke-width="7"/>
+<path d="M252 682 q10 12 8 26M276 676 q8 14 4 28" stroke="#b45f24" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- paddle motion arcs -->
+<g fill="none" stroke="#aee6ff" stroke-width="8" stroke-linecap="round" opacity=".85">
+ <path d="M196 640 q-34 52-12 104"/><path d="M160 612 q-48 70-20 142"/>
+ <path d="M330 884 q44 30 98 18"/><path d="M560 906 q52 8 92-24"/>
+</g>
+
+<!-- ===== head inside helmet ===== -->
+<!-- ears, floating up -->
+<path d="M258 332 L232 196 Q228 172 254 182 L348 240 Q372 246 344 286 L292 356Z" fill="url(#fur)" stroke="#12334d" stroke-width="8" stroke-linejoin="round"/>
+<path d="M268 308 L254 220 L324 262Z" fill="#ffb3a0"/>
+<path d="M448 292 L514 168 Q526 146 544 168 L556 272 Q576 306 528 312 L472 318Z" fill="url(#fur)" stroke="#12334d" stroke-width="8" stroke-linejoin="round"/>
+<path d="M474 282 L524 196 L534 276Z" fill="#ffb3a0"/>
+<!-- head -->
+<ellipse cx="392" cy="400" rx="164" ry="148" fill="url(#fur)" stroke="#12334d" stroke-width="9"/>
+<!-- white blaze + muzzle -->
+<path d="M392 262 q34 66 30 128 q-2 44 34 70 q34 26 18 62 q-16 34-82 34 q-66 0-82-34 q-16-36 18-62 q36-26 34-70 q-4-62 30-128Z" fill="#fff8ec"/>
+<ellipse cx="392" cy="492" rx="86" ry="62" fill="#fff8ec"/>
+<!-- cheek fluff -->
+<path d="M238 438 q-34 30-8 62 q22 28 58 12M546 438 q34 30 8 62 q-22 28-58 12" fill="none" stroke="#12334d" stroke-width="7" stroke-linecap="round"/>
+<!-- eyes: shiny, looking right toward noodle -->
+<ellipse cx="318" cy="402" rx="21" ry="27" fill="#241a12"/>
+<ellipse cx="462" cy="402" rx="21" ry="27" fill="#241a12"/>
+<circle cx="330" cy="396" r="8" fill="#fff"/><circle cx="474" cy="396" r="8" fill="#fff"/>
+<circle cx="312" cy="412" r="4" fill="#fff" opacity=".8"/><circle cx="456" cy="412" r="4" fill="#fff" opacity=".8"/>
+<path d="M288 356 q30-18 60-4M432 352 q30-14 60 4" fill="none" stroke="#8a4d1c" stroke-width="8" stroke-linecap="round"/>
+<!-- blush -->
+<ellipse cx="282" cy="462" rx="30" ry="16" fill="#ff9d8a" opacity=".75"/>
+<ellipse cx="502" cy="462" rx="30" ry="16" fill="#ff9d8a" opacity=".75"/>
+<!-- nose -->
+<path d="M362 458 q30-16 60 0 q6 26-30 38 q-36-12-30-38Z" fill="#2b1c14"/>
+<ellipse cx="380" cy="464" rx="11" ry="6" fill="#6b4a38"/>
+<!-- open slurp mouth + tongue -->
+<path d="M348 512 q44 58 96 8 q10 44-34 62 q-50 18-72-28 q-10-24 10-42Z" fill="#7a2e2e" stroke="#12334d" stroke-width="6"/>
+<path d="M386 566 q30 34 66 12 q-4 34-40 36 q-36 0-26-48Z" fill="#ff8fa8" stroke="#c95a74" stroke-width="4"/>
+<path d="M418 584 q4 14 2 26" stroke="#c95a74" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+<!-- helmet bubble -->
+<circle cx="392" cy="390" r="232" fill="url(#glass)"/>
+<circle cx="392" cy="390" r="232" fill="none" stroke="#dceef5" stroke-width="13"/>
+<circle cx="392" cy="390" r="232" fill="none" stroke="#12334d" stroke-width="4" opacity=".55"/>
+<path d="M236 240 a232 232 0 0 1 124-76" fill="none" stroke="#ffffff" stroke-width="17" stroke-linecap="round" opacity=".8"/>
+<path d="M206 324 a232 232 0 0 1 22-60" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+<!-- helmet collar -->
+<path d="M300 560 q96 44 192 0 q4 34-24 48 q-72 26-144 0 q-28-14-24-48Z" fill="#d95f43" stroke="#12334d" stroke-width="7" stroke-linejoin="round"/>
+
+<!-- ===== ramen cup floating ===== -->
+<g transform="rotate(-7 712 776)">
+ <path d="M618 688 L806 688 L782 846 Q780 866 758 866 L666 866 Q644 866 642 846 Z" fill="#fff6e3" stroke="#12334d" stroke-width="8" stroke-linejoin="round"/>
+ <g clip-path="url(#cupclip)">
+  <rect x="610" y="742" width="204" height="62" fill="#d95f43"/>
+  <rect x="610" y="688" width="204" height="20" fill="#f4b63f"/>
+ </g>
+ <text x="712" y="786" text-anchor="middle" font-size="37" font-weight="bold" fill="#ffffff" letter-spacing="3">RAMEN</text>
+ <g fill="#f7e8c8">
+  <ellipse cx="712" cy="824" rx="17" ry="13"/>
+  <circle cx="690" cy="808" r="7"/><circle cx="706" cy="801" r="7"/><circle cx="722" cy="803" r="7"/><circle cx="734" cy="812" r="6"/>
+ </g>
+ <ellipse cx="712" cy="688" rx="94" ry="25" fill="#f2a541" stroke="#12334d" stroke-width="7"/>
+ <ellipse cx="712" cy="684" rx="76" ry="17" fill="#ffc65c"/>
+</g>
+<!-- peeled lid floating off -->
+<g transform="rotate(24 884 606)">
+ <ellipse cx="884" cy="606" rx="50" ry="16" fill="#f7e8c8" stroke="#12334d" stroke-width="6"/>
+ <ellipse cx="884" cy="602" rx="34" ry="9" fill="#ffb35c"/>
+</g>
+
+<!-- right arm + chopsticks chasing the escaping strand -->
+<path d="M590 560 q92-16 140 34 q34 36 8 68 q-28 34-80 8 q-50-26-80-76Z" fill="url(#suit)" stroke="#12334d" stroke-width="8" stroke-linejoin="round"/>
+<g stroke="#8a4d1c" stroke-width="11" stroke-linecap="round">
+ <path d="M724 628 L852 540"/><path d="M736 648 L872 586"/>
+</g>
+<circle cx="728" cy="640" r="33" fill="#f6a94b" stroke="#12334d" stroke-width="7"/>
+<path d="M710 624 q12 12 10 28M734 618 q10 14 6 30" stroke="#b45f24" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- pinched mini noodle at chopstick tips -->
+<path d="M852 540 q30 22 12 44 q-14 18-34 4" fill="none" stroke="#ffd98a" stroke-width="10" stroke-linecap="round"/>
+
+<!-- ===== the ONE LONG NOODLE: cup -> one big loop -> snack hatch -> mouth ===== -->
+<path d="M712 676 q-24-70 40-104 q72-38 112 16 q38 52-18 92 q-54 38-96-4 q-38-38 2-70 q36-28 64 4"
+ fill="none" stroke="#ffd98a" stroke-width="17" stroke-linecap="round"/>
+<path d="M712 676 q-24-70 40-104 q72-38 112 16 q38 52-18 92 q-54 38-96-4 q-38-38 2-70 q36-28 64 4"
+ fill="none" stroke="#e8a83e" stroke-width="17" stroke-linecap="round" stroke-dasharray="3 36" opacity=".55"/>
+<path d="M752 572 q-78-30-144-14" fill="none" stroke="#ffd98a" stroke-width="16" stroke-linecap="round"/>
+<path d="M752 572 q-78-30-144-14" fill="none" stroke="#e8a83e" stroke-width="16" stroke-linecap="round" stroke-dasharray="3 36" opacity=".55"/>
+<path d="M660 676 q-58-14-66-70 q-6-44 36-58" fill="none" stroke="#ffd98a" stroke-width="11" stroke-linecap="round"/>
+<circle cx="608" cy="558" r="31" fill="#1d4e68" stroke="#f4b63f" stroke-width="9"/>
+<circle cx="608" cy="558" r="13" fill="#0e3852"/>
+<path d="M598 552 q-78-2-148-26" fill="none" stroke="#ffd98a" stroke-width="15" stroke-linecap="round"/>
+<g stroke="#8a4d1c" stroke-width="12" stroke-linecap="round">
+ <path d="M738 646 L898 532"/><path d="M750 668 L918 586"/>
+</g>
+<circle cx="742" cy="656" r="34" fill="#f6a94b" stroke="#12334d" stroke-width="7"/>
+<path d="M724 640 q12 12 10 28M748 634 q10 14 6 30" stroke="#b45f24" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- slurp ticks at the mouth -->
+<g stroke="#ffe9a8" stroke-width="7" stroke-linecap="round">
+ <path d="M470 500 l26-14"/><path d="M478 532 l30-4"/>
+</g>
+<!-- chest panel + name tag, drawn clear of the noodle -->
+<g transform="rotate(10 452 676)">
+ <rect x="392" y="628" width="122" height="96" rx="20" fill="#1d4e68" stroke="#12334d" stroke-width="6"/>
+ <circle cx="422" cy="658" r="13" fill="#ffcf4d" stroke="#12334d" stroke-width="4"/>
+ <circle cx="462" cy="658" r="13" fill="#ff7a59" stroke="#12334d" stroke-width="4"/>
+ <circle cx="422" cy="696" r="13" fill="#57d9a3" stroke="#12334d" stroke-width="4"/>
+ <rect x="448" y="684" width="50" height="24" rx="7" fill="#aee6ff" stroke="#12334d" stroke-width="4"/>
+ <path d="M456 696 h34" stroke="#17344d" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="rotate(-8 356 612)">
+ <rect x="302" y="596" width="108" height="34" rx="10" fill="#f4b63f" stroke="#12334d" stroke-width="5"/>
+ <text x="356" y="620" text-anchor="middle" font-size="21" font-weight="bold" fill="#17344d">MOCHI</text>
+</g>
+<!-- tail nub, proud and visible at the hip -->
+<path d="M576 700 q44-8 52 24 q6 30-30 38 q-34 6-40-24 q-4-30 18-38Z" fill="url(#fur)" stroke="#12334d" stroke-width="7"/>
+<ellipse cx="606" cy="722" rx="14" ry="11" fill="#fff3d6"/>
+<!-- broth spheres -->
+<g>
+ <circle cx="640" cy="560" r="17" fill="#f2a541" stroke="#c47a1e" stroke-width="4"/><circle cx="634" cy="553" r="5" fill="#fff3d6"/>
+ <circle cx="596" cy="636" r="12" fill="#f2a541" stroke="#c47a1e" stroke-width="4"/><circle cx="592" cy="632" r="4" fill="#fff3d6"/>
+ <circle cx="806" cy="486" r="14" fill="#f2a541" stroke="#c47a1e" stroke-width="4"/><circle cx="801" cy="480" r="4.5" fill="#fff3d6"/>
+ <circle cx="540" cy="452" r="10" fill="#f2a541" stroke="#c47a1e" stroke-width="3.5"/><circle cx="537" cy="449" r="3.5" fill="#fff3d6"/>
+ <circle cx="884" cy="742" r="16" fill="#f2a541" stroke="#c47a1e" stroke-width="4"/><circle cx="878" cy="735" r="5" fill="#fff3d6"/>
+ <circle cx="470" cy="668" r="11" fill="#f2a541" stroke="#c47a1e" stroke-width="3.5"/><circle cx="466" cy="664" r="3.5" fill="#fff3d6"/>
+</g>
+<!-- floating egg half -->
+<g transform="rotate(-24 148 712)">
+ <ellipse cx="148" cy="712" rx="52" ry="40" fill="#fffdf6" stroke="#12334d" stroke-width="6"/>
+ <circle cx="148" cy="712" r="21" fill="#f4a63f" stroke="#c47a1e" stroke-width="4"/>
+ <circle cx="141" cy="705" r="6" fill="#ffd98a"/>
+</g>
+<!-- narutomaki -->
+<g transform="rotate(18 916 856)">
+ <circle cx="916" cy="856" r="38" fill="#fffdf6" stroke="#12334d" stroke-width="6"/>
+ <path d="M916 856 m-20 0 a20 20 0 1 1 20 20 a13 13 0 1 0-13-13 a7 7 0 1 1 7 7" fill="none" stroke="#ff7fa5" stroke-width="8" stroke-linecap="round"/>
+</g>
+<!-- seasoning packet -->
+<g transform="rotate(-18 122 430)">
+ <rect x="74" y="392" width="96" height="76" rx="10" fill="#57b8d9" stroke="#12334d" stroke-width="6"/>
+ <path d="M74 410 h96M74 450 h96" stroke="#12334d" stroke-width="4" stroke-dasharray="7 6"/>
+ <text x="122" y="442" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">SOUP</text>
+</g>
+<!-- green onion rings + sparkles -->
+<g fill="none" stroke="#57d9a3" stroke-width="6">
+ <circle cx="876" cy="436" r="11"/><circle cx="206" cy="556" r="10"/><circle cx="826" cy="920" r="10"/><circle cx="118" cy="600" r="9"/>
+</g>
+<g fill="#ffe9a8">
+ <path d="M140 268 l7 20 20 7-20 7-7 20-7-20-20-7 20-7Z"/>
+ <path d="M922 560 l6 16 16 6-16 6-6 16-6-16-16-6 16-6Z"/>
+ <path d="M330 118 l6 16 16 6-16 6-6 16-6-16-16-6 16-6Z"/>
+</g>
+<!-- tiny hearts: pure bliss -->
+<g fill="#ff8fa8" stroke="#c95a74" stroke-width="3.5">
+ <path d="M196 356 q-16-20-34-6 q-16 14 2 34 l32 30 32-30 q18-20 2-34 q-18-14-34 6Z"/>
+ <path d="M634 300 q-12-15-26-4 q-12 11 2 26 l24 22 24-22 q14-15 2-26 q-14-11-26 4Z"/>
+</g>
+</svg>
+</body></html>
